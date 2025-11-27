@@ -1,5 +1,7 @@
 # CVAE-MNIST (Improved Conditional Variational Autoencoder)
 
+[English Version](README_EN.md)
+
 本项目实现了一个 **改进的条件变分自编码器 (Conditional Variational Autoencoder, CVAE)**，在 MNIST 手写数字数据集上进行训练，并根据输入类别条件生成对应的手写数字。
 
 ## ✨ What's new
@@ -70,7 +72,8 @@ generate_digit(model, device, digit=3, num_samples=15, save_path="digit3.png")
 ```bash
 ├── cvae_mnist.py            # 主程序
 ├── requirements.txt         # 依赖
-├── README.md                # 使用说明
+├── README.md                # 中文使用说明
+├── README_EN.md             # 英文使用说明
 ├── data/                    # MNIST 数据集缓存
 ├── generated_epoch_*.png    # 定期保存的生成图像
 └── cvae_mnist_best.pth      # 最佳模型权重
